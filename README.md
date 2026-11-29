@@ -74,10 +74,10 @@ Everything profiled for StickerByVIN is published on APIs.io rather than in this
 
 ### APIs (4)
 
-- [StickerByVIN Account API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-account-api/) — The Account API from StickerByVIN, for account.
 - [StickerByVIN Bulk API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-bulk-api/) — The Bulk API from StickerByVIN, for bulk.
 - [StickerByVIN VIN decode API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-vin-decode-api/) — The VIN decode API from StickerByVIN, for vin decode.
 - [StickerByVIN Window sticker API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-window-sticker-api/) — The Window sticker API from StickerByVIN, for window sticker.
+- [StickerByVIN Account API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-account-api/) — The Account API from StickerByVIN, for account.
 
 ### Published properties
 
@@ -134,23 +134,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-11-29
+**Kin Score 49.3** — developing · rubric 0.30.0 · scored 2026-11-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 72.3 |
-| Contract governance | 79.1 |
+| Contract quality | 75.6 |
+| Contract governance | 35.6 |
 | Operational transparency | 23.8 |
-| Developer ergonomics | 39.8 |
+| Developer ergonomics | 35.1 |
 | Access clarity | 27.7 |
 
-**Agent readiness 40.5** — agent-ready (gated down from agent-native)
+**Agent readiness 34.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -159,7 +159,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | signal |
 | Agent Card | flavored (partial credit) |
