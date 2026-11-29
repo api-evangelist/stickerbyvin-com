@@ -64,5 +64,130 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StickerByVIN is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://stickerbyvin.com
+StickerByVIN provides a free VIN lookup service that returns the original window sticker (Monroney label) data for vehicles in the United States. Users can enter a VIN to receive a detailed JSON report of the vehicle’s original options, pricing, and specifications, with an optional PDF. The service offers a free tier of 100 API calls per month for developers, and paid plans for higher volume. The platform also supplies tools for dealers and integrates with AI assistants for quick data retrieval.
+
+**Areas:** Company · VIN · Automotive · DataAPI · WindowSticker
+
+## StickerByVIN on APIs.io
+
+Everything profiled for StickerByVIN is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stickerbyvin-com/](https://apis.io/providers/stickerbyvin-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [StickerByVIN Account API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-account-api/) — The Account API from StickerByVIN, for account.
+- [StickerByVIN Bulk API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-bulk-api/) — The Bulk API from StickerByVIN, for bulk.
+- [StickerByVIN VIN decode API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-vin-decode-api/) — The VIN decode API from StickerByVIN, for vin decode.
+- [StickerByVIN Window sticker API](https://apis.io/apis/stickerbyvin-com/stickerbyvin-com-window-sticker-api/) — The Window sticker API from StickerByVIN, for window sticker.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [StickerByVIN Agentic Access](https://apis.io/agentic-access/stickerbyvin-com/stickerbyvin-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Availability](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-availability/)
+- [BulkJob](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-bulk-job/)
+- [Decode](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-decode/)
+- [DemoDecode](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-demo-decode/)
+- [Sticker](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-sticker/)
+- [Usage](https://apis.io/schemas/stickerbyvin-com/stickerbyvin-com-usage/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stickerbyvin Com Context](https://apis.io/jsonld/stickerbyvin-com/stickerbyvin-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StickerByVIN API Rules](https://apis.io/rules/stickerbyvin-com/stickerbyvin-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StickerByVIN Authentication](https://apis.io/security/stickerbyvin-com/stickerbyvin-com-authentication/)
+- [StickerByVIN Domain Security](https://apis.io/security/stickerbyvin-com/stickerbyvin-com-domain-security/)
+- [StickerByVIN Vulnerability Disclosure](https://apis.io/security/stickerbyvin-com/stickerbyvin-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stickerbyvin.com)
+- [Documentation](https://stickerbyvin.com/developers)
+- [Getting started](https://stickerbyvin.com/dealer/setup)
+- [Security](https://stickerbyvin.com/security)
+- [Terms of service](https://stickerbyvin.com/terms)
+- [Privacy policy](https://stickerbyvin.com/privacy)
+- [Status](https://stickerbyvin.com/status)
+
+## API Evangelist rating
+
+**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 72.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 39.8 |
+| Access clarity | 27.7 |
+
+**Agent readiness 40.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stickerbyvin-com/](https://apis.io/providers/stickerbyvin-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StickerByVIN: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stickerbyvin-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
